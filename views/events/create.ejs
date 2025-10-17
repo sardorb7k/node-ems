@@ -1,0 +1,38 @@
+<div class="col-md-6 mx-auto">
+  <div class="card shadow-sm">
+    <div class="card-header text-center">
+      <h4>Create Event</h4>
+    </div>
+    <div class="card-body">
+      <form action="/events/create" method="post" class="row g-3">
+        <div class="col-12">
+          <label class="form-label">Event Name</label>
+          <input name="name" class="form-control" required />
+        </div>
+        <div class="col-12">
+          <label class="form-label">Description</label>
+          <textarea
+            name="description"
+            class="form-control"
+            rows="3"
+            cols="3"
+            minlength="10"
+            maxlength="400"
+            required
+          ></textarea>
+        </div>
+        <div class="col-6">
+          <label class="form-label">Date</label>
+          <input type="date" name="date" class="form-control" required />
+        </div>
+        <div class="col-6">
+          <label class="form-label">Location</label>
+          <input name="location" class="form-control" required />
+        </div>
+        <div class="text-center mt-3">
+          <button class="btn btn-success w-100">Create Event</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
